@@ -1,0 +1,25 @@
+PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)
+Options in effect:
+  --bfile results/population/pop_qc
+  --chr-set 16
+  --export A
+  --out results/gwas/lead_snp
+  --snp rs64084
+
+Hostname: Juliocbm2222
+Working directory: /mnt/c/Users/julio/Desktop/Poryecto final
+Start time: Fri Dec  4 22:54:21 2026
+
+Random number seed: 1796446461
+15886 MiB RAM detected, ~15031 available; reserving 7943 MiB for main
+workspace.
+Using up to 12 threads (change this with --threads).
+1008 samples (0 females, 0 males, 1008 ambiguous; 1008 founders) loaded from
+results/population/pop_qc.fam.
+82721 variants loaded from results/population/pop_qc.bim.
+Note: No phenotype data present.
+--snp: 1 variant remaining.
+1 variant remaining after main filters.
+--export A: results/gwas/lead_snp.raw written.
+
+End time: Fri Dec  4 22:54:21 2026

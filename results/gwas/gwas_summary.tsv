@@ -1,0 +1,11 @@
+metric	value
+phenotype	YPDCUSO410MM
+snps_tested_M	82721
+bonferroni_threshold	6.0444e-07
+bonferroni_neg_log10	6.219
+bonferroni_significant_snps	424
+genomic_inflation_lambda_gc	2.9704
+lead_variant_id	XIV:179537:2:1
+lead_variant_rsid	rs64084
+lead_variant_p	1.6959e-16
+lead_variant_beta	-0.2018

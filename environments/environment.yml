@@ -1,0 +1,21 @@
+name: yeast-gwas-pipeline
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.10
+  - snakemake>=7.32
+  - graphviz
+  - fastp>=0.23
+  - bwa>=0.7.17
+  - samtools>=1.17
+  - bcftools>=1.17
+  - snpeff>=5.1
+  - plink2>=2.00a3
+  - pandas>=2.0
+  - numpy>=1.24
+  - matplotlib>=3.7
+  - scipy>=1.10
+  - curl
+  - wget

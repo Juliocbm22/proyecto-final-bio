@@ -1,0 +1,39 @@
+PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)
+Options in effect:
+  --bfile results/population/published_nuclear
+  --chr-set 16
+  --geno 0.1
+  --mac 5
+  --maf 0.05
+  --make-bed
+  --max-alleles 2
+  --mind 0.1
+  --out results/population/pop_qc
+
+Hostname: Juliocbm2222
+Working directory: /mnt/c/Users/julio/Desktop/Poryecto final
+Start time: Fri Dec  4 22:54:07 2026
+
+Random number seed: 1796446447
+15886 MiB RAM detected, ~15055 available; reserving 7943 MiB for main
+workspace.
+Using up to 12 threads (change this with --threads).
+1011 samples (0 females, 0 males, 1011 ambiguous; 1011 founders) loaded from
+results/population/published_nuclear.fam.
+82869 variants loaded from results/population/published_nuclear.bim.
+Note: No phenotype data present.
+Calculating sample missingness rates... done.
+3 samples removed due to missing genotype data (--mind).
+IDs written to results/population/pop_qc.mindrem.id .
+1008 samples (0 females, 0 males, 1008 ambiguous; 1008 founders) remaining
+after main filters.
+Calculating allele frequencies... done.
+--geno: 0 variants removed due to missing genotype data.
+148 variants removed due to allele frequency threshold(s)
+(--maf/--max-maf/--mac/--max-mac).
+82721 variants remaining after main filters.
+Writing results/population/pop_qc.fam ... done.
+Writing results/population/pop_qc.bim ... done.
+Writing results/population/pop_qc.bed ... done.
+
+End time: Fri Dec  4 22:54:07 2026

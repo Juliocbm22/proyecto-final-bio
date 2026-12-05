@@ -1,0 +1,96 @@
+# ==============================================================================
+# Configuration for: From FASTQ to GWAS (1002 Yeast Genomes)
+# Organism: Saccharomyces cerevisiae (16 nuclear chromosomes, ~12 Mb)
+# ==============================================================================
+
+samples_tsv: "config/samples.tsv"
+sample_mapping_tsv: "config/sample_id_mapping.tsv"
+
+# Sample scope for Branch A (FASTQ -> Variants): "initial_test" (2) or "target" (10)
+sample_tier: "all"
+
+# Reference Genome (S. cerevisiae S288C R64, GCF_000146045.2)
+reference:
+  accession: "GCF_000146045.2"
+  fasta: "data/reference/S288C_R64.fna"
+  gff3: "data/reference/S288C_R64.gff"
+  fasta_url: "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.fna.gz"
+  gff3_url: "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.gff.gz"
+  nuclear_chromosomes: 16
+  # NCBI RefSeq accessions for S288C R64 nuclear chromosomes I-XVI
+  nuclear_chrom_ids:
+    - "NC_001133.9"
+    - "NC_001134.8"
+    - "NC_001135.5"
+    - "NC_001136.10"
+    - "NC_001137.3"
+    - "NC_001138.5"
+    - "NC_001139.9"
+    - "NC_001140.6"
+    - "NC_001141.2"
+    - "NC_001142.9"
+    - "NC_001143.9"
+    - "NC_001144.5"
+    - "NC_001145.3"
+    - "NC_001146.8"
+    - "NC_001147.6"
+    - "NC_001148.4"
+
+# Phenotype settings (1002 Yeast Genomes)
+phenotype:
+  matrix_url: "http://1002genomes.u-strasbg.fr/files/phenoMatrix_35ConditionsNormalizedByYPD.tab.gz"
+  matrix_file: "data/phenotypes/phenoMatrix_35ConditionsNormalizedByYPD.tab.gz"
+  target_column: "YPDCUSO410MM"
+  description: "Growth normalized to YPD in 10 mM CuSO4 (copper resistance)"
+
+# Published genotypes (Branch B: Population GWAS)
+published_genotypes:
+  tar_url: "http://1002genomes.u-strasbg.fr/files/1011GWASMatrix.tar.gz"
+  tar_file: "data/published_variants/1011GWASMatrix.tar.gz"
+  prefix: "data/published_variants/1011GWAS_matrix"
+  chr_set: 16
+
+# Day 1: QC & Alignment parameters
+fastp:
+  qualified_quality_phred: 20
+  length_required: 50
+  threads: 4
+
+bwa:
+  threads: 4
+  platform: "ILLUMINA"
+
+# Day 2: Variant Calling, Filtering & Annotation
+variant_calling:
+  ploidy: 2
+  min_mq: 20
+  min_bq: 20
+
+variant_filtering:
+  min_qual: 30
+  min_dp: 5
+  min_gq: 20
+  max_missing: 0.10
+
+snpeff:
+  genome: "R64-1-1.105"
+  java_mem: "-Xmx4g"
+
+# Day 3: Population QC, PCA & GWAS
+population_qc:
+  maf: 0.05
+  mac: 5
+  mind: 0.10
+  geno: 0.10
+
+pca:
+  ld_window: 50
+  ld_step: 5
+  ld_r2: 0.2
+  n_pcs: 10
+  covariate_pcs: 3
+
+gwas:
+  alpha: 0.05
+  threads: 4
+  exploratory_pcs: 2

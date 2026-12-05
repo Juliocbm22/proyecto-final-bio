@@ -1,0 +1,460 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "5146292",
+      "5146291",
+      "5146290",
+      "5146289",
+      "5146288",
+      "5146287",
+      "5146286",
+      "5146285",
+      "5146284",
+      "5146283",
+      "5146282",
+      "5146281",
+      "5146280",
+      "5146279",
+      "5146278",
+      "5146277",
+      "5146276",
+      "5146275",
+      "5146274",
+      "5146273",
+      "5146272",
+      "5146271",
+      "5146270",
+      "5146269",
+      "5146268",
+      "5146267",
+      "5146266",
+      "5146265",
+      "5146264",
+      "5146263",
+      "5146262",
+      "5146261",
+      "5146260",
+      "5146259",
+      "5146258",
+      "5146257",
+      "5146256",
+      "5146255",
+      "5146254",
+      "5146253",
+      "5146252",
+      "5146251",
+      "5146250",
+      "5146249",
+      "5146248",
+      "5146247",
+      "5146246",
+      "5146245",
+      "5146244",
+      "5146243"
+    ],
+    "5146292": {
+      "uid": "5146292",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"20207867\" total_bases=\"4014649229\" total_size=\"2725115416\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381150\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082725\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CDAOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"556\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895591</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308658\" total_spots=\"20207867\" total_bases=\"4014649229\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146291": {
+      "uid": "5146291",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"14827354\" total_bases=\"2932943949\" total_size=\"2022941932\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381149\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082231\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_AMGOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"363\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895097</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309347\" total_spots=\"14827354\" total_bases=\"2932943949\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146290": {
+      "uid": "5146290",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"15530622\" total_bases=\"3081140046\" total_size=\"2127700875\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381148\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082719\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CCPOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"564\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895585</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308741\" total_spots=\"15530622\" total_bases=\"3081140046\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146289": {
+      "uid": "5146289",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"12778295\" total_bases=\"2544984060\" total_size=\"1750143448\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381147\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082874\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CMFOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"643\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895740</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308700\" total_spots=\"12778295\" total_bases=\"2544984060\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146288": {
+      "uid": "5146288",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"17352399\" total_bases=\"3433178113\" total_size=\"2475924700\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381146\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082817\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CICOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"705\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895683</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308701\" total_spots=\"17352399\" total_bases=\"3433178113\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146287": {
+      "uid": "5146287",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"20696760\" total_bases=\"4111726418\" total_size=\"2793067670\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381145\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082738\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CDPOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"489\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895604</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309100\" total_spots=\"20696760\" total_bases=\"4111726418\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146286": {
+      "uid": "5146286",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"17792856\" total_bases=\"3552695823\" total_size=\"2320146734\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381144\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082081\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_ACSOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"364\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3894947</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309144\" total_spots=\"17792856\" total_bases=\"3552695823\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146285": {
+      "uid": "5146285",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"20892948\" total_bases=\"4162075764\" total_size=\"2825820086\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381143\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082860\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CLKOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"454\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895726</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308902\" total_spots=\"20892948\" total_bases=\"4162075764\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146284": {
+      "uid": "5146284",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"14485187\" total_bases=\"2870112865\" total_size=\"2003880596\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381142\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082131\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_AFLOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"349\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3894997</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308843\" total_spots=\"14485187\" total_bases=\"2870112865\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146283": {
+      "uid": "5146283",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"17269542\" total_bases=\"3426801654\" total_size=\"2324338961\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381141\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082268\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_APIOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"375\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895134</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308707\" total_spots=\"17269542\" total_bases=\"3426801654\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146282": {
+      "uid": "5146282",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"18563948\" total_bases=\"3720369511\" total_size=\"2278902574\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381140\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082470\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BGGOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"330\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895336</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309365\" total_spots=\"18563948\" total_bases=\"3720369511\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146281": {
+      "uid": "5146281",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"18200560\" total_bases=\"3612002281\" total_size=\"2529456372\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381139\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082552\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BLROSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"563\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895418</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309223\" total_spots=\"18200560\" total_bases=\"3612002281\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146280": {
+      "uid": "5146280",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"33526653\" total_bases=\"6573531281\" total_size=\"5048597184\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381138\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082710\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CCDOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"573\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895576</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308655\" total_spots=\"33526653\" total_bases=\"6573531281\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146279": {
+      "uid": "5146279",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"19087388\" total_bases=\"3818617791\" total_size=\"2407989090\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381137\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082275\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_APROSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"329\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895141</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308871\" total_spots=\"19087388\" total_bases=\"3818617791\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146278": {
+      "uid": "5146278",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"15527480\" total_bases=\"2997471427\" total_size=\"1962163280\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381136\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082306\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_ARQOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"279\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895172</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309201\" total_spots=\"15527480\" total_bases=\"2997471427\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146277": {
+      "uid": "5146277",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"18732765\" total_bases=\"3609270230\" total_size=\"2411966763\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381135\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082297\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_AREOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"337\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895163</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309456\" total_spots=\"18732765\" total_bases=\"3609270230\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146276": {
+      "uid": "5146276",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"14958621\" total_bases=\"2979177564\" total_size=\"1989148328\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381134\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082200\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_AKMOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"325\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895066</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309380\" total_spots=\"14958621\" total_bases=\"2979177564\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146275": {
+      "uid": "5146275",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"16555043\" total_bases=\"3301520977\" total_size=\"2212984156\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381133\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082449\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BFCOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"683\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895315</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309371\" total_spots=\"16555043\" total_bases=\"3301520977\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146274": {
+      "uid": "5146274",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"19793631\" total_bases=\"3946394397\" total_size=\"2638531851\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381132\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082162\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_AHFOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"331\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895028</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309361\" total_spots=\"19793631\" total_bases=\"3946394397\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146273": {
+      "uid": "5146273",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"15353391\" total_bases=\"3041434948\" total_size=\"2118993799\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381131\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082119\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_AETOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"351\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3894985</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308679\" total_spots=\"15353391\" total_bases=\"3041434948\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146272": {
+      "uid": "5146272",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"19873197\" total_bases=\"3945886615\" total_size=\"2681535856\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381130\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082791\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CGQOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"553\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895657</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309461\" total_spots=\"19873197\" total_bases=\"3945886615\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146271": {
+      "uid": "5146271",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"13002002\" total_bases=\"2583115955\" total_size=\"1856320835\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381129\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082827\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CINOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"699\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895693</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309462\" total_spots=\"13002002\" total_bases=\"2583115955\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146270": {
+      "uid": "5146270",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"17895586\" total_bases=\"3555157624\" total_size=\"2408755917\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381128\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082723\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CCTOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"579\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895589</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308694\" total_spots=\"17895586\" total_bases=\"3555157624\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146269": {
+      "uid": "5146269",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"8605522\" total_bases=\"1720392738\" total_size=\"1182810970\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381127\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082882\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CMPOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"507\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895748</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309443\" total_spots=\"8605522\" total_bases=\"1720392738\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146268": {
+      "uid": "5146268",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"17256951\" total_bases=\"3428402544\" total_size=\"2345199095\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381126\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082328\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_ATCOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"346\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895194</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308677\" total_spots=\"17256951\" total_bases=\"3428402544\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146267": {
+      "uid": "5146267",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"17707407\" total_bases=\"3533067217\" total_size=\"2291654388\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381125\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082181\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_AIFOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"379\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895047</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309471\" total_spots=\"17707407\" total_bases=\"3533067217\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146266": {
+      "uid": "5146266",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"23221548\" total_bases=\"4626303948\" total_size=\"3150588014\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381124\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082390\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BBVOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"353\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895256</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308674\" total_spots=\"23221548\" total_bases=\"4626303948\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146265": {
+      "uid": "5146265",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"19514472\" total_bases=\"3892206859\" total_size=\"2568025830\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381123\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082450\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BFDOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"535\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895316</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309389\" total_spots=\"19514472\" total_bases=\"3892206859\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146264": {
+      "uid": "5146264",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"16772153\" total_bases=\"3345270740\" total_size=\"2233301247\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381122\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082487\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BHEOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"344\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895353</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309344\" total_spots=\"16772153\" total_bases=\"3345270740\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146263": {
+      "uid": "5146263",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"23307069\" total_bases=\"4621996809\" total_size=\"3200301717\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381121\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082631\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BRPOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"542\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895497</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309377\" total_spots=\"23307069\" total_bases=\"4621996809\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146262": {
+      "uid": "5146262",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"17923739\" total_bases=\"3557213207\" total_size=\"2486513408\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381120\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082615\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BQPOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"504\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895481</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309158\" total_spots=\"17923739\" total_bases=\"3557213207\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146261": {
+      "uid": "5146261",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"20934609\" total_bases=\"4161921785\" total_size=\"2779965579\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381119\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082932\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CQPOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"551\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895798</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309388\" total_spots=\"20934609\" total_bases=\"4161921785\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146260": {
+      "uid": "5146260",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"17686398\" total_bases=\"3529375755\" total_size=\"2273771714\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381118\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082143\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_AGEOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"369\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895009</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309444\" total_spots=\"17686398\" total_bases=\"3529375755\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146259": {
+      "uid": "5146259",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"15047849\" total_bases=\"2988389859\" total_size=\"2046761927\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381117\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082324\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_ASTOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"363\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895190</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309383\" total_spots=\"15047849\" total_bases=\"2988389859\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146258": {
+      "uid": "5146258",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"14682897\" total_bases=\"2832435215\" total_size=\"1855148899\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381116\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082311\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_ASAOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"299\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895177</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308769\" total_spots=\"14682897\" total_bases=\"2832435215\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146257": {
+      "uid": "5146257",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"19249967\" total_bases=\"3825598163\" total_size=\"2528473937\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381115\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082516\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BIQOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"470\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895382</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309399\" total_spots=\"19249967\" total_bases=\"3825598163\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146256": {
+      "uid": "5146256",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"21423880\" total_bases=\"4230342895\" total_size=\"3039414625\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381114\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082744\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_CEAOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"534\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895610</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309111\" total_spots=\"21423880\" total_bases=\"4230342895\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146255": {
+      "uid": "5146255",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"18612237\" total_bases=\"3712697149\" total_size=\"2451206533\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381113\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082411\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BDBOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"358\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895277</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309348\" total_spots=\"18612237\" total_bases=\"3712697149\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146254": {
+      "uid": "5146254",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"16707997\" total_bases=\"3315503449\" total_size=\"2316267530\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381112\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082621\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BRBOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"508\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895487</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309172\" total_spots=\"16707997\" total_bases=\"3315503449\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146253": {
+      "uid": "5146253",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"18071408\" total_bases=\"3580627917\" total_size=\"2449697400\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381111\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082245\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_ANDOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"359\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895111</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309359\" total_spots=\"18071408\" total_bases=\"3580627917\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146252": {
+      "uid": "5146252",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"17091184\" total_bases=\"3404849630\" total_size=\"2315689661\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381110\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082385\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BBPOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"341\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895251</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308640\" total_spots=\"17091184\" total_bases=\"3404849630\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146251": {
+      "uid": "5146251",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"18553436\" total_bases=\"3714060285\" total_size=\"2322020160\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381109\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082431\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BECOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"352\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895297</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309467\" total_spots=\"18553436\" total_bases=\"3714060285\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146250": {
+      "uid": "5146250",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"18646068\" total_bases=\"3714654586\" total_size=\"2416938850\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381108\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082513\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BIMOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"435\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895379</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309106\" total_spots=\"18646068\" total_bases=\"3714654586\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146249": {
+      "uid": "5146249",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"20116545\" total_bases=\"3995876722\" total_size=\"2777241329\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381107\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082540\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BLDOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"545\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895406</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309474\" total_spots=\"20116545\" total_bases=\"3995876722\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146248": {
+      "uid": "5146248",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"16411089\" total_bases=\"3262690037\" total_size=\"2196966604\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381106\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082251\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_ANKOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"354\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895117</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309162\" total_spots=\"16411089\" total_bases=\"3262690037\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146247": {
+      "uid": "5146247",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"13231172\" total_bases=\"2648241713\" total_size=\"1706659302\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381105\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082055\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_ABHOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"368\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3894921</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309451\" total_spots=\"13231172\" total_bases=\"2648241713\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146246": {
+      "uid": "5146246",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"18027511\" total_bases=\"3599057908\" total_size=\"2284483321\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381104\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082440\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BENOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"419\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895306</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309147\" total_spots=\"18027511\" total_bases=\"3599057908\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146245": {
+      "uid": "5146245",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"21617459\" total_bases=\"4298236844\" total_size=\"2903343744\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381103\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082109\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_AEHOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"396\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3894975</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1308847\" total_spots=\"21617459\" total_bases=\"4298236844\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146244": {
+      "uid": "5146244",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"16419457\" total_bases=\"3281342422\" total_size=\"2163239908\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381102\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082060\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_ABPOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"389\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3894926</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309483\" total_spots=\"16419457\" total_bases=\"3281342422\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    },
+    "5146243": {
+      "uid": "5146243",
+      "expxml": "  <Summary><Title>Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae</Title><Platform instrument_model=\"Illumina HiSeq 2000\">ILLUMINA</Platform><Statistics total_runs=\"1\" total_spots=\"25069398\" total_bases=\"4980801959\" total_size=\"3481646969\" load_done=\"true\" cluster_name=\"public\"/></Summary><Submitter acc=\"ERA581310\" center_name=\"\" contact_name=\"European Nucleotide Archive\" lab_name=\"European Nucleotide Archive\"/><Experiment acc=\"ERX1381101\" ver=\"1\" status=\"public\" name=\"Illumina HiSeq 2000 paired end sequencing; Saccharomyces cerevisiae\"/><Study acc=\"ERP014555\" name=\"The 1002 Saccharomyces cerevisiae Genomes Project\"/><Organism taxid=\"4932\" ScientificName=\"Saccharomyces cerevisiae\"/><Sample acc=\"ERS1082562\" name=\"\"/><Instrument ILLUMINA=\"Illumina HiSeq 2000\"/><Library_descriptor><LIBRARY_NAME>BCM_BMGOSW_r1</LIBRARY_NAME><LIBRARY_STRATEGY>WGS</LIBRARY_STRATEGY><LIBRARY_SOURCE>GENOMIC</LIBRARY_SOURCE><LIBRARY_SELECTION>RANDOM</LIBRARY_SELECTION><LIBRARY_LAYOUT><PAIRED NOMINAL_LENGTH=\"488\"/></LIBRARY_LAYOUT><LIBRARY_CONSTRUCTION_PROTOCOL>none provided</LIBRARY_CONSTRUCTION_PROTOCOL></Library_descriptor><Bioproject>PRJEB13017</Bioproject><Biosample>SAMEA3895428</Biosample>  ",
+      "runs": "                                <Run acc=\"ERR1309341\" total_spots=\"25069398\" total_bases=\"4980801959\" load_done=\"true\" is_public=\"true\" cluster_name=\"public\" static_data_available=\"true\"/>                                ",
+      "extlinks": "",
+      "createdate": "2018/02/21",
+      "updatedate": "2018/02/21"
+    }
+  }
+}

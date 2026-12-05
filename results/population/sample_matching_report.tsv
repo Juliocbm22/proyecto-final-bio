@@ -1,0 +1,8 @@
+metric	value
+genotyped_samples_post_qc	1008
+phenotype_records_total	971
+phenotype_records_non_na	971
+covariate_samples	1008
+matched_gwas_samples	968
+excluded_samples	40
+validation_status	PASSED

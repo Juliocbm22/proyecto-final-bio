@@ -1,0 +1,11 @@
+sample_id	run_accession	fastq_1	fastq_2	fastq_1_url	fastq_2_url	tier
+CDA	ERR1308658	data/raw/CDA_1.fastq.gz	data/raw/CDA_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/008/ERR1308658/ERR1308658_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/008/ERR1308658/ERR1308658_2.fastq.gz	initial_test
+AMG	ERR1309347	data/raw/AMG_1.fastq.gz	data/raw/AMG_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/007/ERR1309347/ERR1309347_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/007/ERR1309347/ERR1309347_2.fastq.gz	initial_test
+CCP	ERR1308741	data/raw/CCP_1.fastq.gz	data/raw/CCP_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/001/ERR1308741/ERR1308741_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/001/ERR1308741/ERR1308741_2.fastq.gz	target
+CMF	ERR1308700	data/raw/CMF_1.fastq.gz	data/raw/CMF_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/000/ERR1308700/ERR1308700_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/000/ERR1308700/ERR1308700_2.fastq.gz	target
+CIC	ERR1308701	data/raw/CIC_1.fastq.gz	data/raw/CIC_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/001/ERR1308701/ERR1308701_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/001/ERR1308701/ERR1308701_2.fastq.gz	target
+CDP	ERR1309100	data/raw/CDP_1.fastq.gz	data/raw/CDP_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/000/ERR1309100/ERR1309100_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/000/ERR1309100/ERR1309100_2.fastq.gz	target
+ACS	ERR1309144	data/raw/ACS_1.fastq.gz	data/raw/ACS_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/004/ERR1309144/ERR1309144_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/004/ERR1309144/ERR1309144_2.fastq.gz	target
+CLK	ERR1308902	data/raw/CLK_1.fastq.gz	data/raw/CLK_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/002/ERR1308902/ERR1308902_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/002/ERR1308902/ERR1308902_2.fastq.gz	target
+AFL	ERR1308843	data/raw/AFL_1.fastq.gz	data/raw/AFL_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/003/ERR1308843/ERR1308843_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/003/ERR1308843/ERR1308843_2.fastq.gz	target
+API	ERR1308707	data/raw/API_1.fastq.gz	data/raw/API_2.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/007/ERR1308707/ERR1308707_1.fastq.gz	ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/007/ERR1308707/ERR1308707_2.fastq.gz	target

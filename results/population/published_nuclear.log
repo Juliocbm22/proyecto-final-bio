@@ -1,0 +1,26 @@
+PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)
+Options in effect:
+  --bfile data/published_variants/1011GWAS_matrix
+  --chr 1-16
+  --chr-set 16
+  --make-bed
+  --out results/population/published_nuclear
+
+Hostname: Juliocbm2222
+Working directory: /mnt/c/Users/julio/Desktop/Poryecto final
+Start time: Fri Dec  4 22:54:06 2026
+
+Random number seed: 1796446446
+15886 MiB RAM detected, ~15147 available; reserving 7943 MiB for main
+workspace.
+Using up to 12 threads (change this with --threads).
+1011 samples (0 females, 0 males, 1011 ambiguous; 1011 founders) loaded from
+data/published_variants/1011GWAS_matrix.fam.
+82869 out of 83794 variants loaded from
+data/published_variants/1011GWAS_matrix.bim.
+Note: No phenotype data present.
+Writing results/population/published_nuclear.fam ... done.
+Writing results/population/published_nuclear.bim ... done.
+Writing results/population/published_nuclear.bed ... done.
+
+End time: Fri Dec  4 22:54:06 2026

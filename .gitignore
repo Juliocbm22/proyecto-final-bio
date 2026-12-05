@@ -1,0 +1,39 @@
+# Large raw sequencing, alignment, and intermediate binary files
+data/raw/*.fastq.gz
+data/raw/*.fq.gz
+data/reference/*.fna*
+data/reference/*.gff*
+data/reference/*.amb
+data/reference/*.ann
+data/reference/*.bwt
+data/reference/*.pac
+data/reference/*.sa
+data/reference/*.fai
+data/published_variants/*.bed
+data/published_variants/*.bim
+data/published_variants/*.fam
+data/published_variants/*.tar.gz
+data/published_variants/*.gvcf.gz
+
+# Large result intermediates (keep figures, TSV summaries, and reports)
+results/qc/*.fastq.gz
+results/alignment/*.bam
+results/alignment/*.bam.bai
+results/variants/*.vcf.gz
+results/variants/*.vcf.gz.tbi
+results/annotation/*.vcf.gz
+results/annotation/*.vcf.gz.tbi
+results/population/*.bed
+results/population/*.bim
+results/population/*.fam
+results/population/*.pgen
+results/population/*.pvar
+results/population/*.psam
+
+# Snakemake & OS artifacts
+.snakemake/
+logs/*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

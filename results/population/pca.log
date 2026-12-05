@@ -1,0 +1,30 @@
+PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)
+Options in effect:
+  --bfile results/population/pop_qc
+  --chr-set 16
+  --extract results/population/ld_pruned.prune.in
+  --out results/population/pca
+  --pca 10
+
+Hostname: Juliocbm2222
+Working directory: /mnt/c/Users/julio/Desktop/Poryecto final
+Start time: Fri Dec  4 22:54:10 2026
+
+Random number seed: 1796446450
+15886 MiB RAM detected, ~14949 available; reserving 7943 MiB for main
+workspace.
+Using up to 12 threads (change this with --threads).
+1008 samples (0 females, 0 males, 1008 ambiguous; 1008 founders) loaded from
+results/population/pop_qc.fam.
+82721 variants loaded from results/population/pop_qc.bim.
+Note: No phenotype data present.
+--extract: 10260 variants remaining.
+Calculating allele frequencies... done.
+10260 variants remaining after main filters.
+Constructing GRM: done.
+Correcting for missingness... done.
+Extracting eigenvalues and eigenvectors... done.
+--pca: Eigenvectors written to results/population/pca.eigenvec , and
+eigenvalues written to results/population/pca.eigenval .
+
+End time: Fri Dec  4 22:54:13 2026
