@@ -1,35 +1,35 @@
 # From FASTQ to GWAS: Pipeline Bioinformático Automatizado en *Saccharomyces cerevisiae*
 
-Pipeline bioinformático modular, automatizado y reproducible implementado en **Snakemake** utilizando datos genómicos y fenotípicos reales del proyecto **1002 Yeast Genomes** (*Peter et al., 2018, Nature*). Procesa los **16 cromosomas nucleares** de *Saccharomyces cerevisiae* (~12 Mb, ensamblaje de referencia S288C R64, `GCF_000146045.2`) desde datos crudos de secuenciación hasta el estudio de asociación de genoma completo (GWAS).
+Pipeline bioinformático modular, automatizado y reproducible implementado en **Snakemake** utilizando datos genómicos y fenotípicos reales del proyecto **1002 Yeast Genomes** (*Peter et al., 2018, Nature*). Procesa los **16 cromosomas nucleares** de *Saccharomyces cerevisiae* (~12 Mb, ensamblaje de referencia S288C R64, `GCF_000146045.2`) desde datos crudos de secuenciación hasta el estudio de asociación de genoma completo (GWAS), su visualización e interpretación biológica.
 
 ---
 
-## 1. Arquitectura del Proyecto (Dos Ramas)
+## 1. Arquitectura del Proyecto
 
-El pipeline implementa **15 módulos** organizados en dos ramas independientes que convergen en el análisis GWAS y la visualización:
+El pipeline integra **15 módulos** organizados en dos ramas complementarias que comparten el genoma de referencia, las tablas de correspondencia y el análisis estadístico:
 
-- **Rama A — Procesamiento desde FASTQ (10 cepas de `ERP014555`):** descarga de lecturas *paired-end* desde ENA (`CDA`, `AMG`, `CCP`, `CMF`, `CIC`, `CDP`, `ACS`, `CLK`, `AFL`, `API`), control de calidad con `fastp`, alineamiento contra los 16 cromosomas nucleares con `bwa mem` (con *read groups* `@RG` `SM`), procesamiento BAM con `samtools`, llamado conjunto de variantes con `bcftools mpileup/call`, normalización/filtrado y anotación funcional con `SnpEff`. Incluye además una regla opcional de GWAS exploratorio (`exploratory_gwas`).
-- **Rama B — GWAS Poblacional (1,011 cepas publicadas):** filtrado a los 16 cromosomas nucleares (`1011GWASMatrix.tar.gz`), control de calidad poblacional con `PLINK 2`, *LD pruning* y análisis de componentes principales (`PCA`), validación estricta 1-a-1 de correspondencia genotipo–fenotipo–covariables (`scripts/match_samples.py`), regresión lineal ajustada por los primeros 3 PCs para el fenotipo cuantitativo **`YPDCUSO410MM`** (crecimiento normalizado en YPD con 10 mM de $\text{CuSO}_4$), visualización e interpretación biológica.
+- **Rama A — Procesamiento desde FASTQ (10 cepas de `ERP014555`):** adquisición y validación de muestras (`CDA`, `AMG`, `CCP`, `CMF`, `CIC`, `CDP`, `ACS`, `CLK`, `AFL`, `API`), control de calidad con `fastp`, alineamiento contra los 16 cromosomas nucleares con `BWA-MEM` (con *read groups* `@RG` `SM`), procesamiento BAM con `SAMtools`, llamado conjunto diploide con `BCFtools`, normalización/filtrado y anotación funcional con `SnpEff`. Incluye además una regla para GWAS exploratorio (`exploratory_gwas`).
+- **Rama B — GWAS Poblacional (1,011 cepas publicadas):** filtrado a los 16 cromosomas nucleares (`1011GWASMatrix.tar.gz`), control de calidad poblacional con `PLINK 2`, *LD pruning* y análisis de componentes principales (`PCA`), integración y validación estricta 1-a-1 genotipo–fenotipo–covariables (`scripts/match_samples.py`), regresión lineal ajustada por los primeros 3 PCs para el fenotipo cuantitativo **`YPDCUSO410MM`** (crecimiento normalizado en YPD con 10 mM de $\text{CuSO}_4$), visualización e interpretación biológica.
 
 ### Módulos del Pipeline (15 Módulos)
 
-| Día | N.º | Módulo | Archivo | Función |
+| Etapa | N.º | Módulo | Archivo | Función |
 |---|---|---|---|---|
-| **Día 1** | 1 | `prepare_samples` | `modules/preprocessing/prepare_samples.smk` | Selección y mapeo verificado de 10 cepas (`ERP014555`) |
-| **Día 1** | 2 | `download_fastq` | `modules/preprocessing/download_fastq.smk` | Descarga de archivos FASTQ *paired-end* |
-| **Día 1** | 3 | `prepare_reference` | `modules/preprocessing/prepare_reference.smk` | Descarga e indexado de S288C R64 (16 cromosomas nucleares + GFF3) |
-| **Día 1** | 4 | `read_qc` | `modules/preprocessing/read_qc.smk` | Control de calidad y *trimming* con `fastp` (Q20, $\ge 50$ bp) |
-| **Día 1** | 5 | `alignment` | `modules/alignment/alignment.smk` | Alineamiento con `BWA-MEM` y `@RG` (`SM`) |
-| **Día 1** | 6 | `bam_processing` | `modules/alignment/bam_processing.smk` | `fixmate`, `sort`, `markdup`, `index`, `flagstat` y `coverage` |
-| **Día 2** | 7 | `joint_variant_calling` | `modules/variants/joint_variant_calling.smk` | Llamado conjunto diploide (`bcftools mpileup` + `call`) |
-| **Día 2** | 8 | `filter_variants` | `modules/variants/filter_variants.smk` | Normalización, `DP>=5`, `GQ>=20`, `QUAL>=30`, SNPs bialélicos |
-| **Día 2** | 9 | `annotate_variants` | `modules/variants/annotate_variants.smk` | Anotación funcional con `SnpEff` |
-| **Día 3** | 10 | `prepare_published_genotypes` | `modules/gwas/prepare_published_genotypes.smk` | Extracción y selección de los 16 cromosomas nucleares |
-| **Día 3** | 11 | `population_qc` | `modules/gwas/population_qc.smk` | Filtrado poblacional (`MAF>=0.05`, `MAC>=5`, `mind/geno<=0.10`) |
-| **Día 3** | 12 | `pca` | `modules/gwas/pca.smk` | *LD pruning* (`50 5 0.2`) y cálculo de 10 PCs |
-| **Día 3** | 13 | `match_samples` | `modules/gwas/match_samples.smk` | Integración y validación estricta `one_to_one` (`match_samples.py`) |
-| **Día 3** | 14 | `gwas` | `modules/gwas/gwas.smk` | GWAS lineal ajustado por PC1–PC3 (`PLINK 2 --glm`) |
-| **Día 3** | 15 | `report_results` | `modules/gwas/report_results.smk` | Generación de 6 gráficos, tabla Top-10 y métricas (`visualize_results.py`) |
+| **Adquisición y QC** | 1 | `prepare_samples` | `modules/preprocessing/prepare_samples.smk` | Selección y mapeo verificado de 10 cepas (`ERP014555`) |
+| **Adquisición y QC** | 2 | `download_fastq` | `modules/preprocessing/download_fastq.smk` | Descarga de archivos FASTQ *paired-end* |
+| **Adquisición y QC** | 3 | `prepare_reference` | `modules/preprocessing/prepare_reference.smk` | Descarga e indexado de S288C R64 (16 cromosomas nucleares + GFF3) |
+| **Adquisición y QC** | 4 | `read_qc` | `modules/preprocessing/read_qc.smk` | Control de calidad y *trimming* con `fastp` (Q20, $\ge 50$ bp) |
+| **Alineamiento** | 5 | `alignment` | `modules/alignment/alignment.smk` | Alineamiento con `BWA-MEM` y `@RG` (`SM`) |
+| **Alineamiento** | 6 | `bam_processing` | `modules/alignment/bam_processing.smk` | `fixmate`, `sort`, `markdup`, `index`, `flagstat` y `coverage` |
+| **Variantes** | 7 | `joint_variant_calling` | `modules/variants/joint_variant_calling.smk` | Llamado conjunto diploide (`bcftools mpileup` + `call`) |
+| **Variantes** | 8 | `filter_variants` | `modules/variants/filter_variants.smk` | Normalización, `DP>=5`, `GQ>=20`, `QUAL>=30`, SNPs bialélicos |
+| **Variantes** | 9 | `annotate_variants` | `modules/variants/annotate_variants.smk` | Anotación funcional con `SnpEff` |
+| **GWAS y Reporte** | 10 | `prepare_published_genotypes` | `modules/gwas/prepare_published_genotypes.smk` | Extracción y selección de los 16 cromosomas nucleares |
+| **GWAS y Reporte** | 11 | `population_qc` | `modules/gwas/population_qc.smk` | Filtrado poblacional (`MAF>=0.05`, `MAC>=5`, `mind/geno<=0.10`) |
+| **GWAS y Reporte** | 12 | `pca` | `modules/gwas/pca.smk` | *LD pruning* (`50 5 0.2`) y cálculo de 10 PCs |
+| **GWAS y Reporte** | 13 | `match_samples` | `modules/gwas/match_samples.smk` | Integración y validación estricta `one_to_one` (`match_samples.py`) |
+| **GWAS y Reporte** | 14 | `gwas` | `modules/gwas/gwas.smk` | GWAS lineal ajustado por PC1–PC3 (`PLINK 2 --glm`) |
+| **GWAS y Reporte** | 15 | `report_results` | `modules/gwas/report_results.smk` | Generación de 6 gráficos, tabla Top-10 y métricas (`visualize_results.py`) |
 
 ---
 
@@ -53,9 +53,8 @@ El pipeline implementa **15 módulos** organizados en dos ramas independientes q
 ├── environments/
 │   └── environment.yml
 ├── docs/
-│   ├── dag_day1.svg
-│   ├── dag_day2.svg
-│   └── dag_day3.svg
+│   ├── dag_full.svg
+│   └── dag_population_gwas.svg
 └── results/
     ├── figures/
     ├── gwas/
@@ -67,7 +66,7 @@ El pipeline implementa **15 módulos** organizados en dos ramas independientes q
 ## 3. Instrucciones de Ejecución
 
 ### Requisitos e Instalación
-Crear el entorno Conda con todas las dependencias bioinformáticas:
+Crear y activar el entorno Conda con todas las dependencias bioinformáticas:
 ```bash
 conda env create -f environments/environment.yml
 conda activate yeast-gwas-pipeline
@@ -78,43 +77,39 @@ conda activate yeast-gwas-pipeline
    ```bash
    snakemake --dry-run
    ```
-2. **Ejecución por etapas progresivas:**
+2. **Ejecución completa o por rama:**
    ```bash
-   # Día 1: Adquisición, QC y alineamiento (Rama A)
-   snakemake --cores 4 day1
-
-   # Día 2: Llamado, filtrado y anotación de variantes (Rama A)
-   snakemake --cores 4 day2
-
-   # Día 3: GWAS poblacional, integración y visualización (Rama B)
-   snakemake --cores 4 day3
-
    # Pipeline completo (Rama A + Rama B)
    snakemake --cores 4 all
+
+   # Rama A: desde FASTQ hasta variantes anotadas
+   snakemake --cores 4 variant_calling
+
+   # Rama B: GWAS poblacional, integración y visualización
+   snakemake --cores 4 population_gwas
 
    # GWAS exploratorio opcional sobre las 10 cepas desde FASTQ
    snakemake --cores 4 exploratory_gwas
    ```
 3. **Generación de diagramas DAG:**
    ```bash
-   snakemake --forceall --dag day1 | dot -Tsvg > docs/dag_day1.svg
-   snakemake --forceall --dag day2 | dot -Tsvg > docs/dag_day2.svg
-   snakemake --forceall --dag all  | dot -Tsvg > docs/dag_day3.svg
+   snakemake --forceall --dag all | dot -Tsvg > docs/dag_full.svg
+   snakemake --forceall --dag population_gwas | dot -Tsvg > docs/dag_population_gwas.svg
    ```
 
 ---
 
-## 4. Diagramas DAG Progresivos
+## 4. Diagramas DAG del Pipeline
 
-| Día 1 (6 módulos) | Día 2 (9 módulos) | Día 3 (15 módulos) |
-|---|---|---|
-| ![DAG Día 1](docs/dag_day1.svg) | ![DAG Día 2](docs/dag_day2.svg) | ![DAG Día 3](docs/dag_day3.svg) |
+| Pipeline Completo (15 módulos) | Rama de GWAS Poblacional |
+|---|---|
+| ![DAG Completo](docs/dag_full.svg) | ![DAG GWAS Poblacional](docs/dag_population_gwas.svg) |
 
 ---
 
-## 5. Resultados Obtenidos (Rama B — GWAS Poblacional)
+## 5. Resultados Obtenidos (GWAS Poblacional)
 
-Se ejecutó el flujo completo de GWAS poblacional (`snakemake --cores 4 day3`) sobre los datos reales de *1002 Yeast Genomes* para el fenotipo **`YPDCUSO410MM`** (tolerancia a sulfato de cobre 10 mM):
+Se ejecutó el flujo completo de GWAS poblacional (`snakemake --cores 4 population_gwas`) sobre los datos reales de *1002 Yeast Genomes* para el fenotipo **`YPDCUSO410MM`** (tolerancia a sulfato de cobre 10 mM):
 
 - **Control de calidad poblacional:** de **83,794** variantes iniciales publicadas, **82,869** pertenecen a los 16 cromosomas nucleares (1–16) y **82,721** SNPs bialélicos superaron los filtros (`MAF >= 0.05`, `MAC >= 5`, *missingness* $\le 10\%$) en **1,008** cepas.
 - **Integración genotipo–fenotipo (`match_samples.py`):** validación `one_to_one` superada (`PASSED`). Se intersectaron **968** cepas con genotipo, fenotipo válido y covariables PCA (**40** cepas excluidas por ausencia de dato fenotípico).

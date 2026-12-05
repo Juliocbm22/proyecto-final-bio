@@ -50,7 +50,7 @@ published_genotypes:
   prefix: "data/published_variants/1011GWAS_matrix"
   chr_set: 16
 
-# Day 1: QC & Alignment parameters
+# Read QC & Alignment parameters
 fastp:
   qualified_quality_phred: 20
   length_required: 50
@@ -60,7 +60,7 @@ bwa:
   threads: 4
   platform: "ILLUMINA"
 
-# Day 2: Variant Calling, Filtering & Annotation
+# Variant Calling, Filtering & Annotation
 variant_calling:
   ploidy: 2
   min_mq: 20
@@ -76,7 +76,7 @@ snpeff:
   genome: "R64-1-1.105"
   java_mem: "-Xmx4g"
 
-# Day 3: Population QC, PCA & GWAS
+# Population QC, PCA & GWAS
 population_qc:
   maf: 0.05
   mac: 5

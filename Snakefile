@@ -14,20 +14,22 @@ if config.get("sample_tier", "all") == "initial_test":
 SAMPLES = samples_df["sample_id"].tolist()
 PHENO_COL = config["phenotype"]["target_column"]
 
-# --- Day 1: Data Acquisition, QC & Alignment (Modules 1-6) ---
+# --- Stage 1: Data Acquisition & Read QC ---
 include: "modules/preprocessing/prepare_samples.smk"
 include: "modules/preprocessing/download_fastq.smk"
 include: "modules/preprocessing/prepare_reference.smk"
 include: "modules/preprocessing/read_qc.smk"
+
+# --- Stage 2: Alignment & BAM Processing ---
 include: "modules/alignment/alignment.smk"
 include: "modules/alignment/bam_processing.smk"
 
-# --- Day 2: Variant Calling, Filtering & Annotation (Modules 7-9) ---
+# --- Stage 3: Variant Calling, Filtering & Functional Annotation ---
 include: "modules/variants/joint_variant_calling.smk"
 include: "modules/variants/filter_variants.smk"
 include: "modules/variants/annotate_variants.smk"
 
-# --- Day 3: Population Genetics, Sample Matching & GWAS (Modules 10-15) ---
+# --- Stage 4: Population Genetics, Sample Integration, GWAS & Reporting ---
 include: "modules/gwas/prepare_published_genotypes.smk"
 include: "modules/gwas/population_qc.smk"
 include: "modules/gwas/pca.smk"
@@ -41,6 +43,7 @@ rule all:
         # Branch A (FASTQ -> Annotated Variants)
         "results/annotation/variants.annotated.vcf.gz",
         "results/annotation/variant_annotations.tsv",
+        "results/annotation/annotation_summary.html",
         # Branch B (Published Genotypes -> Population GWAS & Figures)
         "results/figures/01_variant_filtering.png",
         "results/figures/02_functional_consequences.png",
@@ -52,14 +55,7 @@ rule all:
         "results/gwas/gwas_summary.tsv",
         "results/population/sample_matching_report.tsv"
 
-rule day1:
-    input:
-        expand("results/alignment/{sample}.bam", sample=SAMPLES),
-        expand("results/alignment/{sample}.bam.bai", sample=SAMPLES),
-        expand("results/alignment/{sample}.flagstat.txt", sample=SAMPLES),
-        expand("results/alignment/{sample}.coverage.tsv", sample=SAMPLES)
-
-rule day2:
+rule variant_calling:
     input:
         "results/variants/variants.filtered.vcf.gz",
         "results/variants/filtering_statistics.tsv",
@@ -67,7 +63,7 @@ rule day2:
         "results/annotation/variant_annotations.tsv",
         "results/annotation/annotation_summary.html"
 
-rule day3:
+rule population_gwas:
     input:
         "results/figures/01_variant_filtering.png",
         "results/figures/02_functional_consequences.png",
